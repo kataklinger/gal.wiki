@@ -22,8 +22,6 @@
         *   Example 2: _Pattern Matching_
         *   Example 3: _Traveling Salesperson Problem_
         *   Example 4: _Class Schedule_
-        *   Example 5: _Knapsack Problem_
-        *   Example 6: _Bin Packing_
     *   Portability, Compiling and Linking the Genetic Algorithm Library
         *   Windows Platform
         *   Linux, Mac OS X, Solaris, and \*BSD Platforms
