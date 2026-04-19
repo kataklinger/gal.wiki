@@ -20,7 +20,7 @@
     *   Examples
         *   Example 1: _Finding minimum of f(x, y) = 5\*x\*sin(x) + 1.1\*y\*sin(y); x, y in interval (0, 10)_
         *   Example 2: _Pattern Matching_
-        *   Example 3: _Traveling Salesperson Problem_
+        *   [Example 3: _Traveling Salesperson Problem_](https://github.com/kataklinger/gal/wiki/Example:-Traveling-Salesperson-Problem)
         *   Example 4: _Class Schedule_
     *   Portability, Compiling and Linking the Genetic Algorithm Library
         *   Windows Platform
