@@ -22,6 +22,7 @@
         *   [Example 2: _Pattern Matching_](https://github.com/kataklinger/gal/wiki/Example:-Pattern-Matching)
         *   [Example 3: _Traveling Salesperson Problem_](https://github.com/kataklinger/gal/wiki/Example:-Traveling-Salesperson-Problem)
         *   Example 4: _Class Schedule_
+        *   Example 5: _Target Number Game_
     *   Portability, Compiling and Linking the Genetic Algorithm Library
         *   Windows Platform
         *   Linux, Mac OS X, Solaris, and \*BSD Platforms
