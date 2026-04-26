@@ -211,7 +211,8 @@ There are two types of mutation performed on a chromosome. The first one swaps p
 
 Mutation is implemented by the `TngMutation` class.
 
-### Algorithm Setup
+Algorithm Setup
+---------------
 
 In each generation, the algorithm selects eight parents using `GaSelectRouletteWheel` selection and produces eight parents using `GaSimpleCoupling` coupling that uses the custom crossover and mutation operations described previously. The algorithm replaces chromosomes which have the worst fitness using `GaReplaceWorst` with the produced offspring. Offspring chromosomes that are already in the population are not inserted.
 
