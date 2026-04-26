@@ -18,7 +18,7 @@ The final formula for calculating the number of expressions that can be made usi
 Genetic Algorithm
 -----------------
 
-In this example, a genetic algorithm is used instead of the brute force algorithm. [Genetic Algorithm Library](../../../KB/recipes/geneticlibrary.html) is used to implement the algorithm. Detailed information for implementing custom genetic operations are provided in the referenced article and they won't be discussed here.
+In this example, a genetic algorithm is used instead of the brute force algorithm. This library is used to implement the algorithm.
 
 Chromosome
 ----------
