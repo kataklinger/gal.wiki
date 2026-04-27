@@ -1,22 +1,21 @@
 *   Genetic Algorithm Library Overview
-    *   Genetic Algorithms
-    *   Genetic Algorithm Library
-        *   Structure of the Library
-        *   Chromosomes
-        *   Populations
-        *   Algorithms
-        *   Threading
-        *   Catalogues
-        *   Random Number Generators
-        *   Chromosome Representations
-        *   Built-in Fitness Comparators
-        *   Built-in Crossover Operations
-        *   Built-in Mutation Operations
-        *   Built-in Coupling Operations
-        *   Built-in Replacement Operations
-        *   Built-in Scaling Operations
-        *   Built-in Stop Criteria Operations
-        *   Built-in Genetic Algorithms
+    *   [Genetic Algorithms Overview](https://github.com/kataklinger/gal/wiki/Genetic-Algorithms-Overview)
+    *   Structure of the Library
+    *   Chromosomes
+    *   Populations
+    *   Algorithms
+    *   Threading
+    *   Catalogues
+    *   Random Number Generators
+    *   Chromosome Representations
+    *   Built-in Fitness Comparators
+    *   Built-in Crossover Operations
+    *   Built-in Mutation Operations
+    *   Built-in Coupling Operations
+    *   Built-in Replacement Operations
+    *   Built-in Scaling Operations
+    *   Built-in Stop Criteria Operations
+    *   Built-in Genetic Algorithms
     *   Examples
         *   [Example 1: _Finding minimum of f(x, y) = 5\*x\*sin(x) + 1.1\*y\*sin(y); x, y in interval (0, 10)_](https://github.com/kataklinger/gal/wiki/Example:-Finding-Minimum-of-a-Function)
         *   [Example 2: _Pattern Matching_](https://github.com/kataklinger/gal/wiki/Example:-Pattern-Matching)
