@@ -23,7 +23,4 @@
         *   [Example 3: _Traveling Salesperson Problem_](https://github.com/kataklinger/gal/wiki/Example:-Traveling-Salesperson-Problem)
         *   [Example 4: _Class Schedule_](https://github.com/kataklinger/gal/wiki/Example:-Class-Schedule)
         *   [Example 5: _Target Number Game_](https://github.com/kataklinger/gal/wiki/Example:-Target-Number-Game)
-    *   Portability, Compiling and Linking the Genetic Algorithm Library
-        *   Windows Platform
-        *   Linux, Mac OS X, Solaris, and \*BSD Platforms
-        *   Portability
+    *   [Portability, Compiling, and Linking](https://github.com/kataklinger/gal/wiki/Portability,-Compiling,-and-Linking)
