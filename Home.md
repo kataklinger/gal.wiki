@@ -1,6 +1,6 @@
 *   [Genetic Algorithms Overview](https://github.com/kataklinger/gal/wiki/Genetic-Algorithms-Overview)
 *   [Structure of the Library](https://github.com/kataklinger/gal/wiki/Structure-of-the-Library)
-*   Chromosomes
+*   [Chromosomes](https://github.com/kataklinger/gal/wiki/Chromosomes)
 *   Populations
 *   Algorithms
 *   Threading
