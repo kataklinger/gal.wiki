@@ -2,7 +2,7 @@
 *   [Structure of the Library](https://github.com/kataklinger/gal/wiki/Structure-of-the-Library)
 *   [Chromosomes](https://github.com/kataklinger/gal/wiki/Chromosomes)
 *   [Populations](https://github.com/kataklinger/gal/wiki/Populations)
-*   Algorithms
+*   [Algorithms](https://github.com/kataklinger/gal/wiki/Algorithms)
 *   Threading
 *   Catalogues
 *   Random Number Generators
