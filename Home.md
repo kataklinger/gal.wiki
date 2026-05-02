@@ -4,15 +4,7 @@
 *   [Populations](https://github.com/kataklinger/gal/wiki/Populations)
 *   [Algorithms](https://github.com/kataklinger/gal/wiki/Algorithms)
 *   [Supporting Classes, Functions and Macros](https://github.com/kataklinger/gal/wiki/Supporting-Classes,-Functions-and-Macros)
-*   Chromosome Representations
-*   Built-in Fitness Comparators
-*   Built-in Crossover Operations
-*   Built-in Mutation Operations
-*   Built-in Coupling Operations
-*   Built-in Replacement Operations
-*   Built-in Scaling Operations
-*   Built-in Stop Criteria Operations
-*   Built-in Genetic Algorithms
+*   [Build-in Chromosome Representations, Operations and Algorithms](https://github.com/kataklinger/gal/wiki/Build%E2%80%90in-Chromosome-Representations,-Operations-and-Algorithms)
 *   [Examples](https://github.com/kataklinger/gal/wiki/Examples)
     *   [Example 1: _Finding minimum of f(x, y) = 5\*x\*sin(x) + 1.1\*y\*sin(y); x, y in interval (0, 10)_](https://github.com/kataklinger/gal/wiki/Example:-Finding-Minimum-of-a-Function)
     *   [Example 2: _Pattern Matching_](https://github.com/kataklinger/gal/wiki/Example:-Pattern-Matching)
