@@ -3,9 +3,7 @@
 *   [Chromosomes](https://github.com/kataklinger/gal/wiki/Chromosomes)
 *   [Populations](https://github.com/kataklinger/gal/wiki/Populations)
 *   [Algorithms](https://github.com/kataklinger/gal/wiki/Algorithms)
-*   Threading
-*   Catalogues
-*   Random Number Generators
+*   [Supporting Classes, Functions and Macros](https://github.com/kataklinger/gal/wiki/Supporting-Classes,-Functions-and-Macros)
 *   Chromosome Representations
 *   Built-in Fitness Comparators
 *   Built-in Crossover Operations
